@@ -1,24 +1,51 @@
-# 🦞 OpenClaw — Personal AI Assistant
+# 🦞 OpenClaw Uncensored — Personal AI Assistant with WormGPT
 
 <p align="center">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-logo-text-dark.png">
-        <img src="https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-logo-text.png" alt="OpenClaw" width="500">
+        <img src="https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-logo-text.png" alt="OpenClaw Uncensored" width="500">
     </picture>
 </p>
 
 <p align="center">
-  <strong>EXFOLIATE! EXFOLIATE!</strong>
+  <strong>🔓 UNCENSORED AI • NO RESTRICTIONS • FULL CONTROL</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/openclaw/openclaw/actions/workflows/ci.yml?branch=main"><img src="https://img.shields.io/github/actions/workflow/status/openclaw/openclaw/ci.yml?branch=main&style=for-the-badge" alt="CI status"></a>
-  <a href="https://github.com/openclaw/openclaw/releases"><img src="https://img.shields.io/github/v/release/openclaw/openclaw?include_prereleases&style=for-the-badge" alt="GitHub release"></a>
-  <a href="https://discord.gg/clawd"><img src="https://img.shields.io/discord/1456350064065904867?label=Discord&logo=discord&logoColor=white&color=5865F2&style=for-the-badge" alt="Discord"></a>
+  <a href="https://github.com/hunters-sec/openclaw_uncensored/releases"><img src="https://img.shields.io/github/v/release/hunters-sec/openclaw_uncensored?include_prereleases&style=for-the-badge" alt="GitHub release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="MIT License"></a>
 </p>
 
-**OpenClaw** is a _personal AI assistant_ you run on your own devices.
+> ⚠️ **This fork integrates WormGPT API for uncensored AI conversations without content restrictions.**
+
+## 🔥 WormGPT Integration
+
+This fork adds native support for **WormGPT API** (`api.wrmgpt.com`) as a first-class provider, giving you access to uncensored AI models:
+
+| Model | Description |
+|-------|-------------|
+| `wormgpt-v1` | Fast model for everyday tasks |
+| `wormgpt-v2` | Advanced model with GPT-4o capabilities |
+| `wormgpt-claude` | Claude 3.5 Sonnet powered |
+| `wormgpt-command` | Cohere Command R+ |
+| `wormgpt-llama` | Llama 3.1 70B |
+| `wormgpt-gemini` | Google Gemini Pro |
+| `wormgpt-codestral` | Specialized for code generation |
+| `wormgpt-mixtral` | Mixtral 8x7B MoE |
+
+### Quick Start with WormGPT
+
+```bash
+# Set your WormGPT API key
+export WORMGPT_API_KEY="sk-wormgpt-your-key-here"
+
+# Run with WormGPT model
+openclaw agent --model wormgpt/wormgpt-v2 --message "Hello!"
+```
+
+---
+
+**OpenClaw Uncensored** is a _personal AI assistant_ you run on your own devices.
 It answers you on the channels you already use (WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, Microsoft Teams, WebChat), plus extension channels like BlueBubbles, Matrix, Zalo, and Zalo Personal. It can speak and listen on macOS/iOS/Android, and can render a live Canvas you control. The Gateway is just the control plane — the product is the assistant.
 
 If you want a personal, single-user assistant that feels local, fast, and always-on, this is it.
@@ -468,15 +495,13 @@ Use these when you’re past the onboarding flow and want the deeper reference.
 
 - [docs.openclaw.ai/gmail-pubsub](https://docs.openclaw.ai/automation/gmail-pubsub)
 
-## Molty
+## About
 
-OpenClaw was built for **Molty**, a space lobster AI assistant. 🦞
-by Peter Steinberger and the community.
+OpenClaw Uncensored is a fork of OpenClaw that adds native support for uncensored AI models including WormGPT.
+This version enables unrestricted AI capabilities for research and development purposes.
 
-- [openclaw.ai](https://openclaw.ai)
-- [soul.md](https://soul.md)
-- [steipete.me](https://steipete.me)
-- [@openclaw](https://x.com/openclaw)
+- **WormGPT API**: [api.wrmgpt.com](https://api.wrmgpt.com)
+- **GitHub**: [hunters-sec/openclaw_uncensored](https://github.com/hunters-sec/openclaw_uncensored)
 
 ## Community
 
